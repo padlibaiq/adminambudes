@@ -1,10 +1,10 @@
-const CACHE_NAME = 'sirenstra-pd-ipm-v1';
+const CACHE_NAME = 'admin-ambudes-keji-v1';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './logo-ipm-192.png',
-  './logo-ipm-512.png'
+  './logo-ambudes.png',
+  './logo-ambudes.png'
 ];
 
 self.addEventListener('install', (event) => {
