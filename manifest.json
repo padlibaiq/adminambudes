@@ -1,7 +1,7 @@
 {
-  "name": "SIRenstra PD IPM Kabupaten Magelang",
-  "short_name": "SIRenstra PD IPM",
-  "description": "Sistem Informasi Rencana Strategis PD IPM Kabupaten Magelang Periode 2026-2028",
+  "name": "Admin Ambulan Desa Keji",
+  "short_name": "Admin Ambudes Keji",
+  "description": "Sistem Manajemen & Rekapitulasi Layanan Ambulan Desa",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,13 +10,13 @@
   "theme_color": "#064e3b",
   "icons": [
     {
-      "src": "./logo-ipm-192.png",
+      "src": "./logo-ambudes.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./logo-ipm-512.png",
+      "src": "./logo-ambudes.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
